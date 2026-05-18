@@ -1,0 +1,10 @@
+Metric,Value,Formatted Value
+Total records/order items,180519.0,"180,519.00"
+On-time delivery rate,0.4517086844044117,45.17%
+Late delivery rate,0.5482913155955883,54.83%
+Average shipping delay days,0.9260576449016447,0.93
+Average order value,203.77209608617287,203.77
+Average profit margin,0.10832611654592827,10.83%
+Unprofitable order share,0.18714927514555255,18.71%
+Cancellation rate,0.020452140771885507,2.05%
+Suspected fraud order share,0.02250178651554684,2.25%
